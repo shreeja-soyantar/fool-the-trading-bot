@@ -52,7 +52,8 @@ fool-the-trading-bot/
 │   └── simulator.py        runs the market step by step and records data as pandas DataFrames
 ├── notebooks/
 │   ├── week0_starter_pack.ipynb   Python, NumPy, Pandas and ML basics, with exercises
-│   └── week1_order_books.ipynb
+│   ├── week1_order_books.ipynb
+│   └── week2_trading_bot.ipynb    features, ML models and your first trading bot
 ├── tests/                  checks that the simulator is correct (run with `pytest`)
 ├── data/                   put downloaded datasets here (not committed to git)
 ├── RESOURCES.md            reading list for every week
@@ -66,7 +67,7 @@ fool-the-trading-bot/
 |---|---|---|
 | 0 | Starter pack (before the project) | Week 0 notebook with all checks passing |
 | 1 | Markets and order books | Week 1 notebook with plots and exercises |
-| 2 | Trading bot: rules first, then ML | A bot that predicts mid price moves and a backtest of its profit |
+| 2 | Trading bot: rules first, then ML | Rule vs ML predictions, and backtests of taker and maker bots |
 | 3 | Attacker bot: spoofing | A spoofer that makes your Week 2 bot lose money, with numbers |
 | 4 | Smarter attacks | Adversarial or RL-based attacker (stretch goal) |
 | 5 | Defenses | A manipulation detector and a more robust bot |

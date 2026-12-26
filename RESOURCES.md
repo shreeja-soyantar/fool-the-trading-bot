@@ -31,9 +31,11 @@ If something in the notebook is new to you, learn it here:
 
 ## Week 2: Your trading bot (rules first, then ML)
 
+**Do:** [`notebooks/week2_trading_bot.ipynb`](notebooks/week2_trading_bot.ipynb)
+
 - **[scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)**: logistic regression, gradient boosting, cross-validation.
 - [Kaggle Learn: Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning): pipelines, data leakage, gradient boosting.
-- [Ntakaris et al., *Benchmark Dataset for Mid-Price Forecasting of Limit Order Book Data*](https://arxiv.org/abs/1705.03233): the paper behind **FI-2010**, the real order book dataset we use.
+- [Ntakaris et al., *Benchmark Dataset for Mid-Price Forecasting of Limit Order Book Data*](https://arxiv.org/abs/1705.03233): the paper behind **FI-2010**, a well-known real order book dataset. Optional: read it to see how researchers set up the same prediction problem on real data.
 - [Zhang, Zohren & Roberts, *DeepLOB*](https://arxiv.org/abs/1808.03668): deep learning on order books, optional for the curious.
 
 ## Week 3: The attacker (spoofing)

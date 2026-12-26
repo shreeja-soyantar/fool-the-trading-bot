@@ -62,3 +62,11 @@ def test_same_seed_same_result():
     a = simulate(steps=200, seed=7).snapshots
     b = simulate(steps=200, seed=7).snapshots
     assert a.equals(b)
+
+
+def test_recent_snapshots_matches_full_history():
+    market = simulate(steps=50, seed=3)
+    full = market.snapshots
+    recent = market.recent_snapshots(5)
+    assert len(recent) == 5
+    assert recent.reset_index(drop=True).equals(full.tail(5).reset_index(drop=True))

@@ -123,6 +123,16 @@ class Market:
     def snapshots(self) -> pd.DataFrame:
         return pd.DataFrame(self._snapshots)
 
+    def recent_snapshots(self, n: int) -> pd.DataFrame:
+        """
+        The last `n` rows of `snapshots` (fewer at the very start).
+
+        Bots use this inside `act()` to see the market as it was at the end of
+        recent steps. It is much faster than `market.snapshots`, which rebuilds
+        the whole history every time.
+        """
+        return pd.DataFrame(self._snapshots[-n:])
+
     @property
     def trades(self) -> pd.DataFrame:
         df = pd.DataFrame([t.__dict__ for t in self._trades])
